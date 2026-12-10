@@ -29,8 +29,15 @@ Sou estudante de Engenharia de Software na UPE (Garanhuns) e desenvolvo back-end
 
 <img alt="PostgreSQL" title="PostgreSQL" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" /> <img alt="MySQL" title="MySQL" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" /> <img alt="Docker" title="Docker" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" /> <img alt="Git" title="Git" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
 
-### Contribuições
+### Estatísticas
 
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=joaogabrielarj&theme=github_dark" alt="Contribuições no último ano" width="100%" />
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=joaogabrielarj&theme=github_dark" alt="Commits, PRs e issues" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=joaogabrielarj&theme=github_dark" alt="Linguagens com mais commits" width="49%" />
+</p>
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=joaogabrielarj&theme=dark&locale=pt_BR&ring=0F9D58&fire=FF4500&currStreakNum=0F9D58&sideNums=0F9D58&currStreakLabel=0F9D58&dates=FFFFFF&background=1c1c1c" alt="Sequência de contribuições" width="500" />
 </p>
