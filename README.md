@@ -1,58 +1,38 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0F9D58&height=250&section=header&text=Bem-vindo%20ao%20meu%20GitHub&fontColor=FFFFFF&fontSize=50&animation=fadeIn&font=Montserrat&desc=%20Dev%20Full%20Stack%20focado%20em%20transformar%20ideias%20em%20c%C3%B3digo!&descSize=16&descAlignY=48&descAlign=62&fontAlignY=35" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0F9D58&height=220&section=header&text=Jo%C3%A3o%20Gabriel&fontColor=FFFFFF&fontSize=50&fontAlignY=35&desc=Desenvolvedor%20Full%20Stack&descSize=18&descAlignY=55&animation=fadeIn" alt="João Gabriel, desenvolvedor full stack" width="100%" />
 
-Sou um desenvolvedor apaixonado por tecnologia e sempre em busca de novos desafios. Atualmente, estou focado em...
+Sou estudante de Engenharia de Software na UPE (Garanhuns) e desenvolvo back-end e front-end. Tenho interesse em dados e em IA aplicada à educação.
 
-### Formas de contato
-<a href="https://www.linkedin.com/in/joaogabrielarj/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-<a href="mailto:jgazevedo.jobs@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joaogabrielarj/)
+[![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jgazevedo.jobs@gmail.com)
 
-### Stack de Tecnologias
-<div style="display: inline_block"><br>
-  <img align="center" alt="Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
-  <img align="center" alt="React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="Node" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />
-  <img align="center" alt="Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="Java" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg">
-  <img align="center" alt="PostgreSQL" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" />
-  <img align="center" alt="SQL" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azuresqldatabase/azuresqldatabase-original.svg" />
-  <img align="center" alt="Git" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
-</div>
+### Projetos em destaque
 
-### IDEs
-<div style="display: inline_block"><br>
-  <img align="center" alt="VSCode" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" />
-  <img align="center" alt="IntelliJ" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" />
-  <img align="center" alt="PyCharm" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pycharm/pycharm-original.svg" />
-</div>
+| Projeto | O que é | Tecnologias |
+|---|---|---|
+| [Zeppel](https://github.com/joaogabrielarj/delivery-front) | Front-end de uma plataforma de delivery, em grupo | TypeScript |
+| [Spotify Analytics](https://github.com/joaogabrielarj/elt-spotify) | Pipeline ELT em camadas para análise de dados do Spotify | PySpark, Delta Lake, Databricks |
+| [Event-Driven PyBoy](https://github.com/joaogabrielarj/software-architecture) | Arquitetura orientada a eventos integrada a um emulador de Game Boy | Python |
+| [Data Warehouse](https://github.com/joaogabrielarj/sql-data-warehouse-project) | Projeto de data warehouse | T-SQL |
+| [To-do List](https://github.com/joaogabrielarj/todo-list-java) | Aplicação de tarefas no console, com MVC | Java |
 
----
+### Tecnologias
 
-### Minhas Estatísticas do GitHub
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=joaogabrielarj&show_icons=true&theme=dark&title_color=0F9D58&icon_color=0F9D58&text_color=FFFFFF&bg_color=1c1c1c&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub de João Gabriel" width="450"/>
+**Linguagens**
 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaogabrielarj&layout=compact&langs_count=7&theme=dark&title_color=0F9D58&text_color=FFFFFF&bg_color=1c1c1c" alt="Linguagens Mais Usadas por João Gabriel" width="450"/>
+<img alt="Java" title="Java" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" /> <img alt="Python" title="Python" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" /> <img alt="TypeScript" title="TypeScript" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" /> <img alt="JavaScript" title="JavaScript" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
 
-  <img src="https://streak-stats.demolab.com/?user=joaogabrielarj&theme=dark&locale=pt_BR&ring=0F9D58&fire=FF4500&currStreakNum=0F9D58&sideNums=0F9D58&currStreakLabel=0F9D58&dates=FFFFFF&background=1c1c1c" alt="Sequência de Contribuições de João Gabriel" width="450"/>
-</div>
+**Frameworks**
 
----
+<img alt="Spring" title="Spring" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" /> <img alt="FastAPI" title="FastAPI" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" /> <img alt="React" title="React" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" /> <img alt="Node.js" title="Node.js" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />
 
-### Atividade nos últimos 31 dias
-<div align="center">
-  <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=joaogabrielarj&bg_color=1c1c1c&color=0F9D58&line=0F9D58&point=FFFFFF&area=true&hide_border=true" alt="Gráfico de Atividade do GitHub">
-  </a>
-</div>
+**Banco de dados e ferramentas**
 
----
+<img alt="PostgreSQL" title="PostgreSQL" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" /> <img alt="MySQL" title="MySQL" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" /> <img alt="Docker" title="Docker" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" /> <img alt="Git" title="Git" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
 
-### Meus Troféus
-<div align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=joaogabrielarj&theme=matrix&row=1&title_color=0F9D58&text_color=FFFFFF&bg_color=1c1c1c" alt="Troféus do GitHub">
-  </a>
-</div>
+### Contribuições
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0F9D58&height=90&section=footer&animation=fadeIn" width="100%" />
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=joaogabrielarj&theme=dark&locale=pt_BR&ring=0F9D58&fire=FF4500&currStreakNum=0F9D58&sideNums=0F9D58&currStreakLabel=0F9D58&dates=FFFFFF&background=1c1c1c" alt="Sequência de contribuições" width="500" />
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0F9D58&height=90&section=footer" alt="" width="100%" />
