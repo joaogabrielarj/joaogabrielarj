@@ -9,9 +9,9 @@
 ## Sobre mim
 
 ```python
-class JoaoGabriel:
+class JoaoAraujo:
     def __init__(self):
-        self.nome      = "João Gabriel"
+        self.nome      = "João Araújo"
         self.formacao  = "Engenharia de Software, UPE Garanhuns"
         self.foco      = ["Engenharia de Dados", "Full Stack"]
         self.construo  = ["Pipelines ELT", "APIs", "Interfaces web"]
