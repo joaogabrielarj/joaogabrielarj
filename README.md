@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4A0000,50:B71C1C,100:FF5252&height=220&section=header&text=Jo%C3%A3o%20Gabriel&fontColor=FFFFFF&fontSize=52&fontAlignY=36&desc=Engenharia%20de%20Dados%20%7C%20Full%20Stack&descSize=19&descAlignY=57&animation=fadeIn" alt="João Gabriel, engenharia de dados e full stack" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4A0000,50:B71C1C,100:FF5252&height=220&section=header&text=Jo%C3%A3o%20Ara%C3%BAjo&fontColor=FFFFFF&fontSize=52&fontAlignY=36&desc=Engenharia%20de%20Dados%20%7C%20Full%20Stack&descSize=19&descAlignY=57&animation=fadeIn" alt="João Araújo, engenharia de dados e full stack" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=E53935&center=true&vCenter=true&width=600&lines=Do+dado+bruto+%C3%A0+tela;Pipelines%2C+APIs+e+interfaces;Sempre+aprendendo" alt="Do dado bruto à tela; pipelines, APIs e interfaces" />
 
